@@ -28,13 +28,13 @@ pipeline {
             }
         }
 
-        stage('Terraform apply') {
+        /*stage('Terraform apply') {
             steps {
                 withCredentials([[$class: 'AmazonWebServicesCredentialsBinding', credentialsId: 'aws-creds']]) {
                     sh 'terraform apply -auto-approve'
                 }
             }
-        }
+        }*/
 
         stage('Terraform destroy') {
             steps {
