@@ -36,12 +36,12 @@ pipeline {
             }
         }
 
-        /*stage('Terraform destroy') {
+        stage('Terraform destroy') {
             steps {
                 withCredentials([[$class: 'AmazonWebServicesCredentialsBinding', credentialsId: 'aws-creds']]) {
                     sh 'terraform destroy -auto-approve'
                 }
             }
-        }*/
+        }
     }
 }
